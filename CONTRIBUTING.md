@@ -293,3 +293,11 @@ myth-count branch while leaving anchor liveness active. The old exit-only test
 would pass; attributed matching refuses. This bounded shell reader handles the
 workflow's literal opening-line declarations, not arbitrary shell syntax.
 Standalone negative steps outside these two groups retain their existing gates.
+
+## Merging while hosted CI is unavailable
+
+Hosted CI (GitHub Actions) is not running for this repository at the moment, so the required status checks are
+switched off. A pull request is merged only when this repository's own checks were run locally on the pull request's
+head and passed. The pull request records the command, its exit code and the commit SHA, and the merge is pinned to
+that SHA (`gh pr merge --match-head-commit <sha>`). A check that did not run does not count as passing. The required
+checks come back when hosted CI runs again.
