@@ -22,7 +22,7 @@ standing instruction #2 encodes, written down as a column.
 
 | What changes | Evidence | State |
 |---|---|---|
-| README's link to @sshlg93 points at `https://x.com/sshlg93`, not `x.com/intent/follow`; the visible text is unchanged (owner order of 2026-12-02, relayed by the Fabric CEO) | `git grep -n intent/follow` prints nothing | never |
+| README's link to @sshlg93 points at `https://x.com/sshlg93`, not `x.com/intent/follow`; the visible text is unchanged (owner order of 2026-12-02, relayed by the Fabric CEO) | `git grep -n 'https://x\.com/intent'` prints nothing | never |
 | 0.33.1 in the manifests and `SKILL-CARD.md` | `python3 test/validate.py` PASS on the candidate | test-only |
 
 ## v0.33.0 candidate: Google's ranking hub and generative AI controls (2026-11-25)
