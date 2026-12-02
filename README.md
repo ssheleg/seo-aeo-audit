@@ -16,7 +16,7 @@ Ask: `Audit example.com and explain why answer engines do not cite it.`
 
 **[Detailed docs →](https://skills.sshlg.me/skills/seo-aeo-audit/)**
 
-**[Docs, and every skill →](https://skills.sshlg.me/)** · [this skill's page](https://skills.sshlg.me/skills/seo-aeo-audit/) · [follow @sshlg93 on X](https://x.com/intent/follow?screen_name=sshlg93)
+**[Docs, and every skill →](https://skills.sshlg.me/)** · [this skill's page](https://skills.sshlg.me/skills/seo-aeo-audit/) · [follow @sshlg93 on X](https://x.com/sshlg93)
 
 Loads in **DeepSeek Harness** (`dsh`) with **no plugin to write**: it reads the
 Agent Skills standard directly, scanning `~/.agents/skills` — where `npx skills

@@ -18,6 +18,13 @@ A green check nobody has watched fail is `test-only` at best. That is the rule
 standing instruction #2 encodes, written down as a column.
 
 
+## v0.33.1 candidate: the X link opens the profile, not the follow dialog (2026-12-02)
+
+| What changes | Evidence | State |
+|---|---|---|
+| README's link to @sshlg93 points at `https://x.com/sshlg93`, not `x.com/intent/follow`; the visible text is unchanged (owner order of 2026-12-02, relayed by the Fabric CEO) | `git grep -n intent/follow` prints nothing | never |
+| 0.33.1 in the manifests and `SKILL-CARD.md` | `python3 test/validate.py` PASS on the candidate | test-only |
+
 ## v0.33.0 candidate: Google's ranking hub and generative AI controls (2026-11-25)
 
 | What changes | Evidence | State |
@@ -610,7 +617,7 @@ replace. Releases from v0.13.0 forward get a row each.
 ## Releases at or above the floor with no section here
 
 That policy was a sentence with nothing reading it, and the sentence lost.
-**Sixteen** of the fifty-five releases at or above `v0.13.0` have no section
+**Sixteen** of the fifty-six releases at or above `v0.13.0` have no section
 above — declared here and
 counted by `test/validate.py` against `CHANGELOG.md`, rather than absent and invisible.
 They are **not** backfilled: writing them now would be writing them from the changelog,
