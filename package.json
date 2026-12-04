@@ -1,6 +1,6 @@
 {
   "name": "@ssheleg/seo-aeo-audit",
-  "version": "0.33.1",
+  "version": "0.33.2",
   "scripts": {
     "test": "python3 tools/lang/cyrillic_scan.py check . && bash scripts/check-docs.sh && npm run test:audit",
     "test:negatives": "python3 test/negatives.py",

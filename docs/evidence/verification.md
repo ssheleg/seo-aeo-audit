@@ -18,6 +18,12 @@ A green check nobody has watched fail is `test-only` at best. That is the rule
 standing instruction #2 encodes, written down as a column.
 
 
+## v0.33.2 candidate: system documentation in English (2026-12-04)
+
+Order 72185b98, the family's English-docs row. Evidence on the candidate tree: `python3 tools/lang/cyrillic_scan.py check .`
+exits 0 (fabric-workspace counted 15 living lines on 2026-12-03); 0.33.2 in every version place
+(12 files); the repository's `validate` workflow runs on the release PR in Forgejo.
+
 ## v0.33.1 candidate: the X link opens the profile, not the follow dialog (2026-12-02)
 
 | What changes | Evidence | State |
@@ -617,7 +623,7 @@ replace. Releases from v0.13.0 forward get a row each.
 ## Releases at or above the floor with no section here
 
 That policy was a sentence with nothing reading it, and the sentence lost.
-**Sixteen** of the fifty-six releases at or above `v0.13.0` have no section
+**Sixteen** of the fifty-seven releases at or above `v0.13.0` have no section
 above — declared here and
 counted by `test/validate.py` against `CHANGELOG.md`, rather than absent and invisible.
 They are **not** backfilled: writing them now would be writing them from the changelog,
